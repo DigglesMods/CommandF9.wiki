@@ -1,5 +1,5 @@
 # CommandF9
-##Deutsch
+## Deutsch
 Ändert das F9-Kommando. Idee von Abys ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188)). 
 
 ### TOOLS
@@ -39,7 +39,7 @@ Beispiel 3: Inventar 1 Keule, 1 Schwert; Wiggle Waffenerfahrung 10 > Keule wird 
 * Typ: bool
 * Werte können sein: True, False
 
-##English
+## English
 Changes the F9 command. Idea from Abys ([wiggles.ruka.at](http://wiggles.ruka.at/forum/viewtopic.php?f=9&t=188)). 
 
 ### TOOLS
